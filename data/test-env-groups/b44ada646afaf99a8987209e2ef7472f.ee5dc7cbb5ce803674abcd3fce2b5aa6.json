@@ -1,1 +1,1 @@
-{"id":"b44ada646afaf99a8987209e2ef7472f.ee5dc7cbb5ce803674abcd3fce2b5aa6","fullName":"tests.smoke.test_payments.TestPayments#test_payments_list","name":"test_payments_list[limit_1]","status":"passed","testResultsByEnv":{"default":"99506d271ddeb256ae44814967268d1a"}}
+{"id":"b44ada646afaf99a8987209e2ef7472f.ee5dc7cbb5ce803674abcd3fce2b5aa6","fullName":"tests.smoke.test_payments.TestPayments#test_payments_list","name":"test_payments_list[limit_1]","status":"passed","testResultsByEnv":{"default":"93f7a95f7a93b9c4db09c5d00cc94b12"}}
